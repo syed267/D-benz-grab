@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+     <link rel="icon" href="../ass/logot.png">
+  <link rel="stylesheet" href="../home.css">
+    <link rel="stylesheet" href="../css/about.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+ <header class="navbar">
+  <div class="nav-container">
+    <!-- Brand Logo -->
+ <a href="../index.html" class="brand">
+      <div class="brand-icon">
+        <img src="../ass/dbenz-logo-transparent.png" alt="D' Benz Garb Logo" />
+      </div>
+      <div class="brand-text-group">
+        <span class="brand-name">D'BENZ GARB</span>
+        <span class="brand-subtext">Enriched Clothing</span>
+      </div>
+    </a>
+
+    <!-- Mobile Hamburger Button -->
+    <button class="menu-toggle" aria-label="Toggle Menu"
+      onclick="document.getElementById('navWrapper').classList.toggle('open')">
+      ☰
+    </button>
+
+    <!-- Links & CTA -->
+    <div class="nav-menu-wrapper" id="navWrapper">
+      <ul class="nav-links">
+        <li><a href="../index.html" >Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+
+        <!-- Industries Dropdown (8 Items) -->
+        <li class="nav-item-dropdown" id="industriesDropdown">
+         <a href="Products" class="dropdown-trigger"
+  onclick="event.preventDefault(); document.getElementById('industriesDropdown').classList.toggle('active-dropdown');">
+Products
+  <svg class="chevron" viewBox="0 0 24 24">
+    <polyline points="6 9 12 15 18 9"></polyline>
+  </svg>
+</a>
+          <ul class="dropdown-menu">
+            <li><a href="../Sports wear/sw.html">Sports &amp; Active wear</a></li>
+            <li><a href="../School and College/sc.html">Schools &amp; College</a></li>
+            <li><a href="../Accessories/accessories.html">Accessories &amp; Essentials</a></li>
+             <li><a href="../Office/office.html">Corporate &amp; Office Wear</a></li>
+            <li><a href="../Hospital/hos.html">Hospital  &amp; Healthcare</a></li>
+            <li><a href="../Industrial/ind.html">Industrial &amp; Safety</a></li>
+            <li><a href="../Hotels/hotel.html">Hotels &amp; Hospitality</a></li>
+          </ul>
+        </li>
+
+        <li><a href="../Collection/collection.html">Collections</a></li>
+        <li><a href="../Contact/contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Right Action Group: CTA + WhatsApp -->
+      <div class="nav-actions">
+         <a href="https://wa.me/919876543210?text=Hello%20D'Benz%20Garb,%20I%20would%20like%20to%20inquire%20about%20a%20bulk%20order."
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="nav-whatsapp" 
+           aria-label="Chat on WhatsApp" 
+           title="Chat with us on WhatsApp">
+          <svg viewBox="0 0 32 32" class="wa-icon">
+            <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.404L3.1 29.02l6.784-1.78a12.74 12.74 0 0 0 6.12 1.56h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.438h-.004a10.61 10.61 0 0 1-5.41-1.482l-.388-.23-4.026 1.056 1.074-3.924-.252-.402a10.585 10.585 0 0 1-1.628-5.656c0-5.862 4.77-10.632 10.636-10.632 2.84 0 5.51 1.106 7.518 3.116a10.563 10.563 0 0 1 3.114 7.518c0 5.864-4.772 10.636-10.632 10.636zm5.834-7.964c-.32-.16-1.892-.934-2.186-1.04-.292-.106-.506-.16-.72.16-.212.32-.824 1.04-1.01 1.254-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.492.14-.652.144-.144.32-.374.48-.56.16-.186.212-.32.32-.534.106-.212.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.212 0-.56.08-.852.4-.294.32-1.12 1.094-1.12 2.668s1.146 3.094 1.306 3.308c.16.212 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.616-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.292-.214-.612-.374z"/>
+          </svg>
+        </a>
+        <a href="../Request/request.html" class="nav-cta">Request a bulk quote</a>
+        
+        <!-- Replace 919876543210 with your WhatsApp number -->
+       
+      </div>
+    </div>
+  </div>
+</header>
+
+
+
+  <section class="identity-editorial" id="about">
+  <!-- Bottom-Left Organic Blob & Fine Gold Botanical Accent -->
+  <div class="editorial-corner-shape" aria-hidden="true"></div>
+  <svg class="editorial-botanical" viewBox="0 0 180 260" fill="none" aria-hidden="true">
+    <path d="M22 252C44 190 76 120 128 32" stroke="#FACC15" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M74 134C48 124 34 102 36 82C56 88 70 108 74 134Z" stroke="#FACC15" stroke-width="1.2"/>
+    <path d="M96 92C74 80 62 60 66 42C84 48 94 68 96 92Z" stroke="#FACC15" stroke-width="1.2"/>
+    <path d="M52 178C28 168 14 148 16 128C34 134 48 154 52 178Z" stroke="#FACC15" stroke-width="1.2"/>
+    <path d="M84 114C108 106 128 114 138 130C120 138 98 132 84 114Z" stroke="#FACC15" stroke-width="1.2"/>
+    <path d="M62 158C88 152 108 160 118 176C98 182 78 176 62 158Z" stroke="#FACC15" stroke-width="1.2"/>
+    <path d="M106 72C126 64 144 70 154 84C138 90 120 86 106 72Z" stroke="#FACC15" stroke-width="1.2"/>
+  </svg>
+
+  <div class="identity-container">
+    <!-- LEFT COLUMN: EDITORIAL CONTENT -->
+    <div class="identity-text">
+      <span class="identity-eyebrow">UNIFORMS WITH IDENTITY</span>
+
+      <h2 class="identity-heading">
+        Designed for <em>Identity.</em>
+        Crafted for Excellence.
+      </h2>
+
+      <!-- Curved Gold Brush Underline -->
+      <svg class="identity-swoosh" viewBox="0 0 180 14" fill="none" aria-hidden="true">
+        <path d="M3 10.5C54 3.5 122 2.5 177 7.5" stroke="#FACC15" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+
+      <p class="identity-desc">
+        We create quality uniforms that bring together comfort, confidence and style.
+        From schools to corporate spaces, we deliver uniform solutions that make every identity stand out.
+      </p>
+
+      <div class="identity-actions">
+        <a href="#collections" class="btn-editorial-pill">
+          <span>EXPLORE UNIFORMS</span>
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+
+    
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: ORGANIC CURVED IMAGE MASK + GOLD SPARKLE RING -->
+    <div class="identity-visual">
+      <div class="organic-photo-frame">
+        <!-- Replace with your portrait/team uniform image or video -->
+        <img src="abi/ab2.webp" alt="D' Benz Garb Tailored Uniforms" loading="lazy" />
+      </div>
+
+      <!-- Decorative Gold Arc & 4-Point Star matching reference -->
+      <svg class="gold-orbit-star" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+        <path d="M18 142C82 128 130 78 142 14" stroke="#FACC15" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>
+        <path d="M124 88L128.5 101.5L142 106L128.5 110.5L124 124L119.5 110.5L106 106L119.5 101.5L124 88Z" fill="#FACC15"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+
+<section class="about-editorial" id="about-us">
+  <!-- Subtle Central Radial Ambient Glow matching reference -->
+  <div class="about-center-glow" aria-hidden="true"></div>
+
+  <div class="about-editorial-grid">
+    <!-- LEFT COLUMN: Large Serif Title + Tall Vertical Atelier Image -->
+    <div class="about-left-col">
+      <div class="about-title-block">
+        <h2 class="about-main-title">About <br> <em>D’ Benz Garb.</em></h2>
+      </div>
+
+      <figure class="about-tall-figure">
+        <img
+          src="abi/wmremove-transformed (3).webp"
+          alt="Tailoring and garment pattern craftsmanship at D' Benz Garb"
+          loading="lazy"
+        />
+      </figure>
+    </div>
+
+    <!-- RIGHT COLUMN: Intro Copy + Wide Fabric Detail Image + Brand Story -->
+    <div class="about-right-col">
+      <div class="about-copy-top">
+        <p class="lead-para">
+          <strong>D’ Benz Garb</strong> is a Coimbatore-based uniform manufacturing and solutions
+          company with a journey rooted in the garment and apparel industry since 2016–17.
+        </p>
+        <p>
+          Our journey began with a passion for fashion and a deep understanding of how uniforms
+          create identity, confidence and a sense of belonging. In 2017, we established
+          <strong>SCOOBUCK SOLUTIONS</strong> as a one-stop solution for school uniforms and
+          accessories. With a vision to expand our capabilities and serve multiple industries,
+          the venture evolved into <strong>D’ BENZ GARB</strong>.
+        </p>
+        
+      </div>
+
+      <figure class="about-wide-figure">
+        <img
+          src="abi/new1.jpeg"
+          alt="Woven and knitted premium garment fabric inspection"
+          loading="lazy"
+        />
+      </figure>
+
+      <div class="about-copy-bottom">
+       <p>
+          Today, D’ Benz Garb partners with <strong>45+ organisations</strong> across educational
+          institutions, corporates, hospitals, hotels, industries and civil works, delivering
+          customized apparel and uniform solutions. We specialize in both woven and knitted garments, offering a comprehensive range of
+          products, including school uniforms, corporate wear, healthcare uniforms, hospitality
+          apparel, industrial workwear, sportswear, promotional T-shirts and essential uniform
+          accessories.
+        </p>
+       
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="history-timeline-section" id="history">
+  <div class="history-container">
+    <!-- Section Header -->
+    <div class="history-header">
+      <span class="history-tag">OUR JOURNEY &amp; HERITAGE</span>
+      <h2>Company History &amp; <em>Establishment</em></h2>
+      <p>
+        From understanding institutional discipline in the classroom to building multi-industry
+        uniform solutions and luxury professional fashion.
+      </p>
+    </div>
+
+    <!-- Alternating Center-Axis Timeline -->
+    <div class="timeline-wrapper">
+      <!-- Milestone 1: Photo Left | Card Right -->
+      <div class="timeline-row timeline-row--card-right">
+        <div class="timeline-media">
+          <img src="abi/scc.webp" alt="Education sector beginnings 2016-2017" loading="lazy" />
+        </div>
+
+        <div class="timeline-axis" aria-hidden="true">
+          <span class="timeline-dot"></span>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-card-head">
+            <span class="timeline-ribbon">2016–2017</span>
+            <h3>The Beginning (SCOOBUCK SOLUTIONS)</h3>
+          </div>
+          <p>
+            Started the journey in the education sector as a teacher at an international school,
+            developing an understanding of institutional uniforms and their importance.
+          </p>
+        </div>
+      </div>
+
+      <!-- Milestone 2: Card Left | Photo Right -->
+      <div class="timeline-row timeline-row--card-left">
+        <div class="timeline-card">
+          <div class="timeline-card-head">
+            <span class="timeline-ribbon">D’ BENZ GARB</span>
+            <h3>Business Evolution</h3>
+          </div>
+          <p>
+            Expanded the original venture into D’ BENZ GARB, developing customized uniform solutions
+            for multiple industries.  
+                  </p>
+        </div>
+
+        <div class="timeline-axis" aria-hidden="true">
+          <span class="timeline-dot"></span>
+        </div>
+
+        <div class="timeline-media">
+          <img src="abi/11t.webp" alt="Scoobuck Solutions school uniforms and accessories" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Milestone 3: Photo Left | Card Right -->
+      <div class="timeline-row timeline-row--card-right">
+        <div class="timeline-media">
+          <img src="abi/nxt4.webp" alt="D' Benz Garb business evolution" loading="lazy" />
+        </div>
+
+        <div class="timeline-axis" aria-hidden="true">
+          <span class="timeline-dot"></span>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-card-head">
+            <span class="timeline-ribbon">Today</span>
+            <h3>45+ Organizations</h3>
+          </div>
+          <p>
+           Serving organizations across schools, corporates, hospitals, hotels, industries and civil works.
+
+          </p>
+        </div>
+      </div>
+
+      <!-- Milestone 4: Card Left | Photo Right -->
+      <div class="timeline-row timeline-row--card-left">
+        <div class="timeline-card">
+          <div class="timeline-card-head">
+            <span class="timeline-ribbon">2026</span>
+            <h3>BENKQIN</h3>
+          </div>
+          <p>
+            Extended the entrepreneurial journey into premium professional fashion for men and women.
+          </p>
+        </div>
+
+        <div class="timeline-axis" aria-hidden="true">
+          <span class="timeline-dot"></span>
+        </div>
+
+        <div class="timeline-media">
+          <img src="abi/nxt5.webp" alt="Serving 45+ organizations across industries" loading="lazy" />
+        </div>
+      </div>
+
+      
+    </div>
+  </div>
+</section>
+
+
+<section class="dbg-custom-services" id="customization-services">
+  <div class="dbg-cs-container">
+    <div class="dbg-cs-header">
+      <h2 class="dbg-cs-title">Customization <span>Services</span></h2>
+     
+    </div>
+
+    <div class="dbg-cs-grid">
+      <!-- 01 -->
+      <article class="dbg-cs-card">
+        <div class="dbg-cs-top">
+          <span class="dbg-cs-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </span>
+          <span class="dbg-cs-index">01</span>
+        </div>
+        <h3>Your Logo</h3>
+        <p>On uniform, belt, tie, ID and more</p>
+      </article>
+
+      <!-- 02 -->
+      <article class="dbg-cs-card">
+        <div class="dbg-cs-top">
+          <span class="dbg-cs-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="13.5" cy="6.5" r="2.5"/>
+              <circle cx="17.5" cy="10.5" r="2.5"/>
+              <circle cx="8.5" cy="7.5" r="2.5"/>
+              <circle cx="6.5" cy="12.5" r="2.5"/>
+              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" opacity="0.35"/>
+            </svg>
+          </span>
+          <span class="dbg-cs-index">02</span>
+        </div>
+        <h3>Custom Colours &amp; Patterns</h3>
+        <p>Choose your own colours and patterns</p>
+      </article>
+
+      <!-- 03 -->
+      <article class="dbg-cs-card">
+        <div class="dbg-cs-top">
+          <span class="dbg-cs-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2"/>
+              <path d="M3 10h18M9 4v16M15 4v16"/>
+            </svg>
+          </span>
+          <span class="dbg-cs-index">03</span>
+        </div>
+        <h3>Choice of Fabric / Material &amp; Width</h3>
+        <p>Select fabric, material and width as you need</p>
+      </article>
+
+      <!-- 04 -->
+      <article class="dbg-cs-card">
+        <div class="dbg-cs-top">
+          <span class="dbg-cs-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9"/>
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+            </svg>
+          </span>
+          <span class="dbg-cs-index">04</span>
+        </div>
+        <h3>Custom Design &amp; Layout, Text &amp; Font</h3>
+        <p>Design, layout, text and font customized for you</p>
+      </article>
+
+      <!-- 05 -->
+      <article class="dbg-cs-card">
+        <div class="dbg-cs-top">
+          <span class="dbg-cs-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 3v12"/>
+              <path d="M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+              <path d="M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+              <path d="M15 6a9 9 0 0 0-9 9"/>
+              <path d="M18 15l-3-3"/>
+            </svg>
+          </span>
+          <span class="dbg-cs-index">05</span>
+        </div>
+        <h3>Embroidery, Printing &amp; Premium Stitching</h3>
+        <p>Neat embroidery, printing and premium stitching</p>
+      </article>
+
+      <!-- 06 -->
+      <article class="dbg-cs-card">
+        <div class="dbg-cs-top">
+          <span class="dbg-cs-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              <path d="M12 22V12"/>
+              <path d="M3.3 7l8.7 5 8.7-5"/>
+            </svg>
+          </span>
+          <span class="dbg-cs-index">06</span>
+        </div>
+        <h3>Size &amp; Fit Options</h3>
+        <p>All sizes, custom fit</p>
+      </article>
+
+      <!-- 07 (Spans full width on 3-col desktop grid) -->
+      <article class="dbg-cs-card dbg-cs-card--featured">
+        <div class="dbg-cs-featured-inner">
+          <div class="dbg-cs-top">
+            <span class="dbg-cs-icon dbg-cs-icon--gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13" rx="2"/>
+                <path d="M16 8h4l3 3v5h-7V8z"/>
+                <circle cx="5.5" cy="18.5" r="2.5"/>
+                <circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </span>
+            <span class="dbg-cs-index">07</span>
+          </div>
+          <div class="dbg-cs-featured-text">
+            <h3>Bulk Orders &amp; Timely Delivery</h3>
+            <p>Bulk orders delivered on time with consistent finish across every piece</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="mvv-section" id="mission-vision-values">
+  <div class="mvv-container">
+
+    <!-- Main Heading -->
+    <div class="mvv-heading">
+      <h2>
+        Driven by Purpose.  <br>
+        <strong>Defined by Values</strong>
+      </h2>
+      <p>
+        Driven by creativity and quality to craft uniforms that reflect every organization's identity.
+      </p>
+    </div>
+
+    <!-- 3 Layered Infographic Cards -->
+    <div class="mvv-grid">
+
+      <!-- Card 01: Our Mission -->
+      <article class="mvv-card mvv-card--purple">
+        <div class="mvv-card-back" aria-hidden="true"></div>
+        <div class="mvv-card-front">
+          <div class="mvv-icon">
+            <i class="bi bi-bullseye"></i>
+          </div>
+          <span class="mvv-number">01 / MISSION</span>
+          <h3>OUR MISSION</h3>
+          <p>
+            To craft purpose-driven, custom uniforms from scratch tailored to your brand identity,
+            climate, and work environment with superior comfort, durability, and polish.
+          </p>
+          <div class="mvv-badge" aria-hidden="true">01</div>
+        </div>
+      </article>
+
+      <!-- Card 02: Our Vision -->
+      <article class="mvv-card mvv-card--pink">
+        <div class="mvv-card-back" aria-hidden="true"></div>
+        <div class="mvv-card-front">
+          <div class="mvv-icon">
+            <i class="bi bi-eye"></i>
+          </div>
+          <span class="mvv-number">02 / VISION</span>
+          <h3>OUR VISION</h3>
+          <p>
+            To become India’s most trusted design-led uniform brand redefining school, corporate,
+            healthcare, hospitality, and industrial apparel through innovation and fabric excellence.
+          </p>
+          <div class="mvv-badge" aria-hidden="true">02</div>
+        </div>
+      </article>
+
+      <!-- Card 03: Our Core Values -->
+      <article class="mvv-card mvv-card--orange">
+        <div class="mvv-card-back" aria-hidden="true"></div>
+        <div class="mvv-card-front">
+          <div class="mvv-icon">
+            <i class="bi bi-gem"></i>
+          </div>
+          <span class="mvv-number">03 / VALUES</span>
+          <h3>CORE VALUES</h3>
+          <p>
+            Built on creativity, precision tailoring, and lasting partnerships delivering tailored
+            fit, breathable fabrics, and dependable quality your team wears with pride.
+          </p>
+          <div class="mvv-badge" aria-hidden="true">03</div>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section class="craft-future-section" id="careers">
+  <div class="craft-future-container">
+
+    <!-- Clean Left-Aligned Header (matches screenshot) -->
+    <header class="craft-future-header">
+      <h2>Come Craft The Future<br><span>With Us</span></h2>
+      <p>
+        Join us and be a part of a team that values craftsmanship, quality, and teamwork.
+      </p>
+    </header>
+
+    <!-- Pure 3-Column 6-Photo Staggered Collage (no extra badges/overlays) -->
+    <div class="craft-collage-grid">
+
+      <!-- Column 1: Tall Top + Short Bottom -->
+      <div class="craft-col">
+        <div class="craft-tile craft-tile--tall">
+          <img src="abi/re.png" alt="Team discussion and leadership" loading="lazy" />
+        </div>
+        <div class="craft-tile craft-tile--short">
+          <img src="abi/cut.jpeg" alt="Outdoor team collaboration" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Column 2: Short Top + Tall Bottom -->
+      <div class="craft-col">
+        <div class="craft-tile craft-tile--short">
+          <img src="abi/nise.jpeg" alt="Hands-on craftsmanship and production" loading="lazy" />
+        </div>
+        <div class="craft-tile craft-tile--tall">
+          <img src="abi/back.JPG" alt="Design innovation and precision" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Column 3: Tall Top + Short Bottom -->
+      <div class="craft-col">
+        <div class="craft-tile craft-tile--tall">
+          <img src="abi/ss.png" alt="Skilled production specialists" loading="lazy" />
+        </div>
+        <div class="craft-tile craft-tile--short">
+          <img src="abi/new2.jpeg" alt="Teamwork and studio culture" loading="lazy" />
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+  
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <h2>D'BENZ GARB</h2>
+          <div class="footer-tagline">We Don't Just Make Uniforms. We Design Identities.</div>
+          <p>
+            Customised uniform manufacturing crafted for schools, corporates, healthcare, hospitality and industrial sectors combining tailored design, breathable fabrics and precision finishing.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7 .1 5.7.1 4.8.3 4 .6c-.8.3-1.5.7-2.2 1.4C1.1 2.7.7 3.4.4 4.2c-.3.8-.5 1.7-.5 3C0 8.3 0 8.7 0 12s0 3.7.1 5c.1 1.3.3 2.2.6 3 .3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.7.5 3 .6 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.3-.1 2.2-.3 3-.6.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.7.6-3 .1-1.3.1-1.7.1-5s0-3.7-.1-5c-.1-1.3-.3-2.2-.6-3-.3-.8-.7-1.5-1.4-2.2-.7-.7-1.4-1.1-2.2-1.4-.8-.3-1.7-.5-3-.6C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M22.7 0H1.3C.6 0 0 .6 0 1.3v21.3c0 .8.6 1.4 1.3 1.4h11.5v-9.3H9.7v-3.6h3.1V8.4c0-3.1 1.9-4.8 4.7-4.8 1.3 0 2.5.1 2.8.1v3.2h-1.9c-1.5 0-1.8.7-1.8 1.8v2.3h3.6l-.5 3.6h-3.1V24h6.1c.7 0 1.3-.6 1.3-1.3V1.3c0-.7-.6-1.3-1.3-1.3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.5c0 1 .8 1.8 1.8 1.8h20.4c1 0 1.8-.8 1.8-1.8V1.7c0-.9-.8-1.7-1.8-1.7z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#who-we-are">Who We Are</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#why-choose-us">Why Choose Us</a></li>
+            <li><a href="#testimonials">Client Reviews</a></li>
+          </ul>
+        </div>
+
+        <!-- Uniform Categories -->
+        <div class="footer-col">
+          <h3>Uniform Solutions</h3>
+          <ul class="footer-links">
+            <li><a href="#corporate">Corporate &amp; Office Wear</a></li>
+            <li><a href="#industrial">Industrial &amp; Workwear</a></li>
+            <li><a href="#healthcare">Healthcare &amp; Medical</a></li>
+            <li><a href="#hospitality">Hospitality &amp; Hotels</a></li>
+            <li><a href="#schools">School &amp; Institutional</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="footer-col">
+          <h3>Get In Touch</h3>
+          <ul class="contact-list">
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>Coimbatore, Tamil Nadu, India</span>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+              <a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <a href="mailto:info@dbenzgarb.com">info@dbenzgarb.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 D’ Benz Garb. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const bindings = [
+      { selector: ".identity-visual", cls: "dbg-anim anim-right" },
+      { selector: ".about-left-col", cls: "dbg-anim anim-left" },
+      { selector: ".about-right-col", cls: "dbg-anim anim-right" },
+      { selector: ".history-header, .dbg-cs-header, .mvv-heading, .craft-future-header", cls: "dbg-anim" },
+      { selector: ".timeline-row--card-right .timeline-media, .timeline-row--card-left .timeline-card", cls: "dbg-anim anim-left" },
+      { selector: ".timeline-row--card-right .timeline-card, .timeline-row--card-left .timeline-media", cls: "dbg-anim anim-right" },
+      { selector: ".dbg-cs-card, .mvv-card, .craft-tile", cls: "dbg-anim anim-pop", stagger: true }
+    ];
+
+    bindings.forEach(({ selector, cls, stagger }) => {
+      document.querySelectorAll(selector).forEach((el, idx) => {
+        cls.split(" ").forEach(c => el.classList.add(c));
+        if (stagger) {
+          el.classList.add(`anim-d${(idx % 4) + 1}`);
+        }
+      });
+    });
+
+    const revealObserver = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-revealed");
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -36px 0px" }
+    );
+
+    document.querySelectorAll(".dbg-anim").forEach(el => revealObserver.observe(el));
+  });
+</script>
+    
+</body>
+</html>

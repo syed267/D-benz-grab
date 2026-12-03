@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections</title>
+     <link rel="icon" href="../ass/logot.png">
+  <link rel="stylesheet" href="../home.css">
+    <link rel="stylesheet" href="../css/collections.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+ <header class="navbar">
+  <div class="nav-container">
+    <!-- Brand Logo -->
+     <a href="../index.html" class="brand">
+      <div class="brand-icon">
+        <img src="../ass/dbenz-logo-transparent.png" alt="D' Benz Garb Logo" />
+      </div>
+      <div class="brand-text-group">
+        <span class="brand-name">D'BENZ GARB</span>
+        <span class="brand-subtext">Enriched Clothing</span>
+      </div>
+    </a>
+    <!-- Mobile Hamburger Button -->
+    <button class="menu-toggle" aria-label="Toggle Menu"
+      onclick="document.getElementById('navWrapper').classList.toggle('open')">
+      ☰
+    </button>
+
+    <!-- Links & CTA -->
+    <div class="nav-menu-wrapper" id="navWrapper">
+      <ul class="nav-links">
+        <li><a href="../index.html" >Home</a></li>
+        <li><a href="../Aboutus/about.html">About</a></li>
+
+        <!-- Industries Dropdown (8 Items) -->
+        <li class="nav-item-dropdown" id="industriesDropdown">
+         <a href="Products" class="dropdown-trigger"
+  onclick="event.preventDefault(); document.getElementById('industriesDropdown').classList.toggle('active-dropdown');">
+  Products
+  <svg class="chevron" viewBox="0 0 24 24">
+    <polyline points="6 9 12 15 18 9"></polyline>
+  </svg>
+</a>
+          <ul class="dropdown-menu">
+            <li><a href="../Sports wear/sw.html">Sports &amp; Active wear</a></li>
+            <li><a href="../School and College/sc.html">Schools &amp; College</a></li>
+            <li><a href="../Accessories/accessories.html">Accessories &amp; Essentials</a></li>
+             <li><a href="../Office/office.html">Corporate &amp; Office Wear</a></li>
+            <li><a href="../Hospital/hos.html">Hospital  &amp; Healthcare</a></li>
+            <li><a href="../Industrial/ind.html">Industrial &amp; Safety</a></li>
+            <li><a href="../Hotels/hotel.html">Hotels &amp; Hospitality</a></li>
+          </ul>
+        </li>
+
+        <li><a href="collection.html" class="active">Collections</a></li>
+        <li><a href="../Contact/contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Right Action Group: CTA + WhatsApp -->
+      <div class="nav-actions">
+         <a href="https://wa.me/919876543210?text=Hello%20D'Benz%20Garb,%20I%20would%20like%20to%20inquire%20about%20a%20bulk%20order."
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="nav-whatsapp" 
+           aria-label="Chat on WhatsApp" 
+           title="Chat with us on WhatsApp">
+          <svg viewBox="0 0 32 32" class="wa-icon">
+            <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.404L3.1 29.02l6.784-1.78a12.74 12.74 0 0 0 6.12 1.56h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.438h-.004a10.61 10.61 0 0 1-5.41-1.482l-.388-.23-4.026 1.056 1.074-3.924-.252-.402a10.585 10.585 0 0 1-1.628-5.656c0-5.862 4.77-10.632 10.636-10.632 2.84 0 5.51 1.106 7.518 3.116a10.563 10.563 0 0 1 3.114 7.518c0 5.864-4.772 10.636-10.632 10.636zm5.834-7.964c-.32-.16-1.892-.934-2.186-1.04-.292-.106-.506-.16-.72.16-.212.32-.824 1.04-1.01 1.254-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.492.14-.652.144-.144.32-.374.48-.56.16-.186.212-.32.32-.534.106-.212.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.212 0-.56.08-.852.4-.294.32-1.12 1.094-1.12 2.668s1.146 3.094 1.306 3.308c.16.212 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.616-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.292-.214-.612-.374z"/>
+          </svg>
+        </a>
+        <a href="../Request/request.html" class="nav-cta">Request a bulk quote</a>
+        
+        <!-- Replace 919876543210 with your WhatsApp number -->
+       
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<section class="collections-hero">
+  <div class="collections-center">
+    <div class="collections-badge">
+      <span class="collections-tag">D’ BENZ GARB</span>
+      <h2 class="collections-title">Our Collections</h2>
+      <div class="collections-line"></div>
+    </div>
+  </div>
+  <!-- The image as a background is now handled entirely in CSS -->
+</section>
+
+
+
+
+<section class="dbg-purpose-section">
+  <div class="dbg-purpose-inner">
+    <div class="dbg-purpose-copy">
+      <h2 class="dbg-purpose-heading-bold">BEYOND THE DRESS CODE.</h2>
+      <p class="dbg-purpose-heading-italic">Designed with purpose.</p>
+      <p class="dbg-purpose-desc">
+        At D’ Benz Garb, we believe every uniform should reflect an organization's unique identity. From fabric selection and thoughtful design to comfort and functionality, we create customized uniforms that bring together quality, style and purpose.
+      </p>
+    </div>
+
+    <div class="dbg-purpose-visuals">
+      <div class="dbg-frame-primary">
+        <img src="collect/b.2.JPG" alt="D' Benz Garb sculptural dark uniform on orange backdrop">
+      </div>
+      <div class="dbg-frame-secondary">
+        <img src="collect/su.JPG" alt="D' Benz Garb structured uniform collar detail">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dbg-editorial-showcase">
+    <div class="dbg-staggered-grid">
+      <div class="dbg-card dbg-card-1">
+        <img src="collect/sgg.webp" alt="Tailored Corporate Blazer Uniform" />
+      </div>
+
+      <div class="dbg-card dbg-card-2">
+        <img src="collect/m3.png" alt="Executive Suit Detail" />
+      </div>
+
+      <div class="dbg-card dbg-card-3">
+        <img src="collect/md.webp" alt="Editorial Uniform Look" />
+      </div>
+
+      <div class="dbg-card dbg-card-4">
+        <img src="collect/mm1.webp" alt="Modern Bespoke Uniform Styling" />
+      </div>
+
+      <div class="dbg-card dbg-card-5">
+        <img src="collect/llb1.png" alt="Smart Workwear Collection" />
+      </div>
+    </div>
+
+    <div class="dbg-editorial-footer">
+      <h1 class="dbg-editorial-title">A NEW STANDARD OF STYLE</h1>
+    </div>
+  </section>
+
+<section class="dbg-lookbook-section">
+  <div class="dbg-lookbook-container">
+    <!-- Left-Corner Main Title Block -->
+    <header class="dbg-lookbook-header">
+      <h2 class="dbg-lookbook-main-title">
+        <span>Uniform</span> <em>Range &amp; Wear</em>
+      </h2>
+      
+    </header>
+
+
+    
+
+    <!-- 4x2 Grid with Individual Title on Each Image -->
+    <div class="dbg-lookbook-grid">
+      <figure class="dbg-lookbook-card">
+        <img src="collect/st.webp" alt="Shirts & Trousers" />
+        <figcaption class="dbg-lookbook-caption">
+          <h3 class="dbg-card-title">Shirts &amp; Trousers</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="dbg-lookbook-card">
+        <img src="collect/bu.webp" alt="Boys' Uniform Collection" />
+        <figcaption class="dbg-lookbook-caption">
+          <h3 class="dbg-card-title">Boys' Uniform Collection</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="dbg-lookbook-card">
+        <img src="collect/gu.webp" alt="Girls' Uniform Collection" />
+        <figcaption class="dbg-lookbook-caption">
+          <h3 class="dbg-card-title">Girls' Uniform Collection</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="dbg-lookbook-card">
+        <img src="collect/cc.webp" alt="Blazers & Formal Suits" />
+        <figcaption class="dbg-lookbook-caption">
+          <h3 class="dbg-card-title">Blazers &amp; Formal Suits</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="dbg-lookbook-card">
+        <img src="collect/ts.webp" alt="Track Suits & Sportswear" />
+        <figcaption class="dbg-lookbook-caption">
+          <h3 class="dbg-card-title">Track Suits &amp; Sportswear</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="dbg-lookbook-card">
+        <img src="collect/hs.webp" alt="Hoodies, Sweaters & Winterwear" />
+        <figcaption class="dbg-lookbook-caption">
+          <h3 class="dbg-card-title">Hoodies, Sweaters &amp; Winterwear</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="dbg-lookbook-card">
+        <img src="collect/sg.webp" alt="Scout, Guide, NCC & NSS Uniforms" />
+        <figcaption class="dbg-lookbook-caption">
+          <h3 class="dbg-card-title">Scout, Guide, NCC &amp; NSS Uniforms</h3>
+        </figcaption>
+      </figure>
+
+      <figure class="dbg-lookbook-card">
+        <img src="collect/al.webp" alt="Aprons & Lab Coats" />
+        <figcaption class="dbg-lookbook-caption">
+          <h3 class="dbg-card-title">Aprons &amp; Lab Coats</h3>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="accessories-section" id="accessories">
+    <div class="accessories-container">
+
+        <!-- Section Heading -->
+        <div class="accessories-heading">
+            <h2>Accessories <span>Collection</span></h2>
+            <p>
+                Explore our complete range of uniform accessories,
+                designed to complement every uniform with style,
+                comfort and functionality.
+            </p>
+        </div>
+
+        <!-- Accessories Grid -->
+        <div class="accessories-grid">
+
+            <!-- Belts & Ties -->
+            <div class="accessory-card">
+                <div class="accessory-image">
+                    <img src="collect/bt.webp" alt="Belts and Ties">
+                </div>
+                <div class="accessory-content">
+                    <h3>Belts & Ties</h3>
+                    <p>
+                        Brass and metal buckle belts, fabric belts,
+                        NCC/NSS khaki belts and solid, striped
+                        or polka dot ties.
+                    </p>
+                    
+                </div>
+            </div>
+
+            <!-- ID Cards & Lanyards -->
+            <div class="accessory-card">
+                <div class="accessory-image">
+                    <img src="collect/ids.webp" alt="ID Cards and Lanyards">
+                </div>
+                <div class="accessory-content">
+                    <h3>ID Cards & Lanyards</h3>
+                    <p>
+                        Printed ID cards, glitter cards, metal and
+                        PVC holders, with multicolour lanyards
+                        and durable hooks.
+                    </p>
+                    
+                </div>
+            </div>
+
+            <!-- Bags -->
+            <div class="accessory-card">
+                <div class="accessory-image">
+                    <img src="collect/bag.webp" alt="School Bags and Backpacks">
+                </div>
+                <div class="accessory-content">
+                    <h3>Bags</h3>
+                    <p>
+                        School bags and backpacks designed for
+                        everyday convenience, durability
+                        and comfortable carrying.
+                    </p>
+                   
+                </div>
+            </div>
+
+            <!-- Shoes & Socks -->
+            <div class="accessory-card">
+                <div class="accessory-image">
+                    <img src="collect/ssk.webp" alt="Shoes and Socks">
+                </div>
+                <div class="accessory-content">
+                    <h3>Shoes & Socks</h3>
+                    <p>
+                        Formal shoes, sports shoes and comfortable
+                        socks suitable for school, college
+                        and institutional uniforms.
+                    </p>
+                   
+                </div>
+            </div>
+
+            <!-- Caps, Badges & Logos -->
+            <div class="accessory-card">
+                <div class="accessory-image">
+                    <img src="collect/bags.webp" alt="Caps Badges and Logos">
+                </div>
+                <div class="accessory-content">
+                    <h3>Caps, Badges & Logos</h3>
+                    <p>
+                        Customised caps, badges and embroidered
+                        or printed logos that represent your
+                        institution's identity.
+                    </p>
+                   
+                </div>
+            </div>
+
+        </div>
+
+
+    </div>
+</section>
+
+<section class="fabric-section" id="fabricOptions">
+  <div class="fabric-container">
+    <div class="fabric-header">
+      <span class="fabric-eyebrow"> FABRIC OPTIONS</span>
+      <h2>Crafted Fabrics for <em>Every</em> Uniform</h2>
+      <p class="fabric-intro">
+        Our fabric selection includes breathable, durable, and performance-ready textiles tailored to your exact uniform needs:
+      </p>
+
+      
+    </div>
+
+    <div class="fabric-grid" id="fabricGrid">
+      <article class="fabric-card" data-category="shirts">
+        <div class="fabric-card-top">
+          <span class="fabric-num">01</span>
+          <span class="fabric-badge">Everyday &amp; Breathable</span>
+        </div>
+        <h3>Cotton</h3>
+        <p class="fabric-app">Shirts and everyday uniforms</p>
+      </article>
+
+      <article class="fabric-card" data-category="sports">
+        <div class="fabric-card-top">
+          <span class="fabric-num">02</span>
+          <span class="fabric-badge">Active &amp; Resilient</span>
+        </div>
+        <h3>Polyester</h3>
+        <p class="fabric-app">Uniforms and sportswear</p>
+      </article>
+
+      <article class="fabric-card" data-category="shirts trousers">
+        <div class="fabric-card-top">
+          <span class="fabric-num">03</span>
+          <span class="fabric-badge">Balanced &amp; Easy-Care</span>
+        </div>
+        <h3>Poly-cotton</h3>
+        <p class="fabric-app">Shirts and trousers</p>
+      </article>
+
+      <article class="fabric-card" data-category="trousers shirts">
+        <div class="fabric-card-top">
+          <span class="fabric-num">04</span>
+          <span class="fabric-badge">Campus &amp; Daily Wear</span>
+        </div>
+        <h3>CVC</h3>
+        <p class="fabric-app">Institutional uniforms</p>
+      </article>
+
+      <article class="fabric-card" data-category="shirts">
+        <div class="fabric-card-top">
+          <span class="fabric-num">05</span>
+          <span class="fabric-badge">Crisp &amp; Smooth</span>
+        </div>
+        <h3>Poplin</h3>
+        <p class="fabric-app">Shirts and blouses</p>
+      </article>
+
+      <article class="fabric-card" data-category="trousers">
+        <div class="fabric-card-top">
+          <span class="fabric-num">06</span>
+          <span class="fabric-badge">Structured &amp; Durable</span>
+        </div>
+        <h3>Twill</h3>
+        <p class="fabric-app">Trousers and skirts</p>
+      </article>
+
+      <article class="fabric-card" data-category="trousers">
+        <div class="fabric-card-top">
+          <span class="fabric-num">07</span>
+          <span class="fabric-badge">Tailored &amp; Formal</span>
+        </div>
+        <h3>Gabardine</h3>
+        <p class="fabric-app">Formal uniforms and blazers</p>
+      </article>
+
+      <article class="fabric-card" data-category="sports">
+        <div class="fabric-card-top">
+          <span class="fabric-num">08</span>
+          <span class="fabric-badge">Fine &amp; Sleek</span>
+        </div>
+        <h3>Microfiber</h3>
+        <p class="fabric-app">Ties and accessories</p>
+      </article>
+
+      <article class="fabric-card" data-category="sports">
+        <div class="fabric-card-top">
+          <span class="fabric-num">09</span>
+          <span class="fabric-badge">Moisture-Wicking</span>
+        </div>
+        <h3>Dry-fit</h3>
+        <p class="fabric-app">Sportswear</p>
+      </article>
+
+      <article class="fabric-card" data-category="winter">
+        <div class="fabric-card-top">
+          <span class="fabric-num">10</span>
+          <span class="fabric-badge">Soft &amp; Insulating</span>
+        </div>
+        <h3>Fleece</h3>
+        <p class="fabric-app">Winterwear</p>
+      </article>
+
+      <article class="fabric-card" data-category="trousers winter">
+        <div class="fabric-card-top">
+          <span class="fabric-num">11</span>
+          <span class="fabric-badge">Executive &amp; Warm</span>
+        </div>
+        <h3>Wool blend</h3>
+        <p class="fabric-app">Blazers and sweaters</p>
+      </article>
+
+      <article class="fabric-card" data-category="winter">
+        <div class="fabric-card-top">
+          <span class="fabric-num">12</span>
+          <span class="fabric-badge">Heavy Thermal</span>
+        </div>
+        <h3>Polar fleece</h3>
+        <p class="fabric-app">Winter jackets</p>
+      </article>
+    </div>
+
+   
+</section>
+
+
+<section class="dbg-vision-cta">
+  <div class="dbg-vision-bg">
+    <img class="dbg-vision-img" src="collect/yc1.webp" alt="D' Benz Garb Craftsmanship">
+  </div>
+  <div class="dbg-vision-blend"></div>
+  <div class="dbg-vision-vignette"></div>
+  <div class="dbg-vision-glow dbg-vision-glow--pink"></div>
+  <div class="dbg-vision-glow dbg-vision-glow--orange"></div>
+
+  <div class="dbg-vision-container">
+    <div class="dbg-vision-content">
+      <div class="dbg-vision-badge">
+        <span class="dbg-vision-dot"></span>
+        <span>D' Benz Garb</span>
+      </div>
+
+      <h2 class="dbg-vision-title">
+        Your Vision.<br>
+        <span class="dbg-vision-gradient-text">Our Craftsmanship.</span>
+      </h2>
+
+      <p class="dbg-vision-desc">
+        From customized designs to complete uniform solutions,
+        D’ Benz Garb brings your ideas to life with quality fabrics,
+        expert craftsmanship and a perfect fit. Let's create uniforms that
+        represent your identity with confidence.
+      </p>
+
+     
+    </div>
+  </div>
+</section>
+
+  
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <h2>D'BENZ GARB</h2>
+          <div class="footer-tagline">We Don't Just Make Uniforms. We Design Identities.</div>
+          <p>
+            Customised uniform manufacturing crafted for schools, corporates, healthcare, hospitality and industrial sectors combining tailored design, breathable fabrics and precision finishing.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7 .1 5.7.1 4.8.3 4 .6c-.8.3-1.5.7-2.2 1.4C1.1 2.7.7 3.4.4 4.2c-.3.8-.5 1.7-.5 3C0 8.3 0 8.7 0 12s0 3.7.1 5c.1 1.3.3 2.2.6 3 .3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.7.5 3 .6 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.3-.1 2.2-.3 3-.6.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.7.6-3 .1-1.3.1-1.7.1-5s0-3.7-.1-5c-.1-1.3-.3-2.2-.6-3-.3-.8-.7-1.5-1.4-2.2-.7-.7-1.4-1.1-2.2-1.4-.8-.3-1.7-.5-3-.6C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M22.7 0H1.3C.6 0 0 .6 0 1.3v21.3c0 .8.6 1.4 1.3 1.4h11.5v-9.3H9.7v-3.6h3.1V8.4c0-3.1 1.9-4.8 4.7-4.8 1.3 0 2.5.1 2.8.1v3.2h-1.9c-1.5 0-1.8.7-1.8 1.8v2.3h3.6l-.5 3.6h-3.1V24h6.1c.7 0 1.3-.6 1.3-1.3V1.3c0-.7-.6-1.3-1.3-1.3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.5c0 1 .8 1.8 1.8 1.8h20.4c1 0 1.8-.8 1.8-1.8V1.7c0-.9-.8-1.7-1.8-1.7z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#who-we-are">Who We Are</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#why-choose-us">Why Choose Us</a></li>
+            <li><a href="#testimonials">Client Reviews</a></li>
+          </ul>
+        </div>
+
+        <!-- Uniform Categories -->
+        <div class="footer-col">
+          <h3>Uniform Solutions</h3>
+          <ul class="footer-links">
+            <li><a href="#corporate">Corporate &amp; Office Wear</a></li>
+            <li><a href="#industrial">Industrial &amp; Workwear</a></li>
+            <li><a href="#healthcare">Healthcare &amp; Medical</a></li>
+            <li><a href="#hospitality">Hospitality &amp; Hotels</a></li>
+            <li><a href="#schools">School &amp; Institutional</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="footer-col">
+          <h3>Get In Touch</h3>
+          <ul class="contact-list">
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>Coimbatore, Tamil Nadu, India</span>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+              <a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <a href="mailto:info@dbenzgarb.com">info@dbenzgarb.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+  
+      <script src="../js/collection.js"></script>
+
+    
+</body>
+</html>

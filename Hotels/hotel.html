@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessories & Essentials</title>
+      <link rel="icon" href="../ass/logot.png">
+  <link rel="stylesheet" href="../home.css">
+    <link rel="stylesheet" href="../css/allpro.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+ <header class="navbar">
+  <div class="nav-container">
+    <!-- Brand Logo -->
+     <a href="../index.html" class="brand">
+      <div class="brand-icon">
+        <img src="../ass/dbenz-logo-transparent.png" alt="D' Benz Garb Logo" />
+      </div>
+      <div class="brand-text-group">
+        <span class="brand-name">D'BENZ GARB</span>
+        <span class="brand-subtext">Enriched Clothing</span>
+      </div>
+    </a>
+
+    <!-- Mobile Hamburger Button -->
+    <button class="menu-toggle" aria-label="Toggle Menu"
+      onclick="document.getElementById('navWrapper').classList.toggle('open')">
+      ☰
+    </button>
+
+    <!-- Links & CTA -->
+    <div class="nav-menu-wrapper" id="navWrapper">
+      <ul class="nav-links">
+        <li><a href="../index.html" >Home</a></li>
+        <li><a href="about.html" >About</a></li>
+
+        <!-- Industries Dropdown (8 Items) -->
+        <li class="nav-item-dropdown" id="industriesDropdown">
+         <a href="Products" class="active" class="dropdown-trigger"
+  onclick="event.preventDefault(); document.getElementById('industriesDropdown').classList.toggle('active-dropdown');">
+Products
+  <svg class="chevron" viewBox="0 0 24 24">
+    <polyline points="6 9 12 15 18 9"></polyline>
+  </svg>
+</a>
+          <ul class="dropdown-menu">
+            <li><a href="../Sports wear/sw.html">Sports &amp; Active wear</a></li>
+            <li><a href="../School and College/sc.html">Schools &amp; College</a></li>
+            <li><a href="../Accessories/accessories.html">Accessories &amp; Essentials</a></li>
+             <li><a href="../Office/office.html">Corporate &amp; Office Wear</a></li>
+            <li><a href="../Hospital/hos.html">Hospital  &amp; Healthcare</a></li>
+            <li><a href="../Industrial/ind.html">Industrial &amp; Safety</a></li>
+            <li><a href="hotel.html">Hotels &amp; Hospitality</a></li>
+          </ul>
+        </li>
+
+        <li><a href="../Collection/collection.html">Collections</a></li>
+        <li><a href="../Contact/contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Right Action Group: CTA + WhatsApp -->
+      <div class="nav-actions">
+         <a href="https://wa.me/919876543210?text=Hello%20D'Benz%20Garb,%20I%20would%20like%20to%20inquire%20about%20a%20bulk%20order."
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="nav-whatsapp" 
+           aria-label="Chat on WhatsApp" 
+           title="Chat with us on WhatsApp">
+          <svg viewBox="0 0 32 32" class="wa-icon">
+            <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.404L3.1 29.02l6.784-1.78a12.74 12.74 0 0 0 6.12 1.56h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.438h-.004a10.61 10.61 0 0 1-5.41-1.482l-.388-.23-4.026 1.056 1.074-3.924-.252-.402a10.585 10.585 0 0 1-1.628-5.656c0-5.862 4.77-10.632 10.636-10.632 2.84 0 5.51 1.106 7.518 3.116a10.563 10.563 0 0 1 3.114 7.518c0 5.864-4.772 10.636-10.632 10.636zm5.834-7.964c-.32-.16-1.892-.934-2.186-1.04-.292-.106-.506-.16-.72.16-.212.32-.824 1.04-1.01 1.254-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.492.14-.652.144-.144.32-.374.48-.56.16-.186.212-.32.32-.534.106-.212.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.212 0-.56.08-.852.4-.294.32-1.12 1.094-1.12 2.668s1.146 3.094 1.306 3.308c.16.212 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.616-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.292-.214-.612-.374z"/>
+          </svg>
+        </a>
+        <a href="#quote" class="nav-cta">Request a bulk quote</a>
+        
+        <!-- Replace 919876543210 with your WhatsApp number -->
+       
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<section class="hr-catalog-wrapper" aria-labelledby="collectionHeading">
+  <!-- Collection Header & Search -->
+  <div class="hr-collection-hero">
+    <div class="hr-container">
+      <nav class="hr-breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="collections.html">Products</a>
+        <span>/</span>
+        <span class="current">Hotels &amp; Hospitality</span>
+      </nav>
+
+      <div class="hr-eyebrow">
+        <span class="hr-eyebrow-line"></span>
+        <span>PRODUCTS</span>
+      </div>
+
+      <h1 class="hr-collection-title" id="collectionHeading">Hotels &amp; Hospitality</h1>
+      <p class="hr-collection-subtitle">
+        Explore our wide range of uniform accessories, thoughtfully designed to complete your look with style, comfort and functionality.
+      </p>
+
+      <!-- Search Only -->
+      <div class="hr-filter-controls">
+        <div class="hr-search-row">
+          <div class="hr-search-input-wrap">
+            <svg class="hr-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="searchInput" placeholder="Search Your Product" />
+          </div>
+          <button type="button" class="hr-clear-btn" id="clearFiltersBtn">✕ Clear</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Catalog Grid & Pagination -->
+  <div class="catalog-section hr-container" id="catalogTop">
+    <div class="catalog-meta">
+      <div class="product-count" id="productCountText">
+        <strong>8</strong> products · Page 1 of 1
+      </div>
+      <a href="../Contact/contact.html#quote" class="bulk-quote-link">
+        Need a bulk quote? <span>→</span>
+      </a>
+    </div>
+
+    <!-- All 48 Products (Automatically split into 4 Pages x 12 Cards) -->
+    <div class="products-grid" id="productsGrid">
+      <!-- ==================== PAGE 1 OF 4 (Cards 1–12) ==================== -->
+      <a href="../Contact/contact.html#quote" class="product-card">
+        <div class="card-media">
+          <span class="card-badge">HOTEL</span>
+          <img src="hl/chef.webp" alt="Blue &amp; Tan Institutional School Backpack" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Chef Coats & Trousers</h2>
+        </div>
+      </a>
+
+      <a href="../Contact/contact.html#quote" class="product-card">
+        <div class="card-media">
+          <span class="card-badge">HOTEL</span>
+          <img src="hl/su.webp" alt="Maroon &amp; Black Padded School Bag" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Steward Uniforms</h2>
+        </div>
+      </a>
+
+      <a href="../Contact/contact.html#quote" class="product-card">
+        <div class="card-media">
+          <span class="card-badge">HOTEL</span>
+          <img src="hl/ff.webp" alt="Navy Blue Multi-Pocket Campus Backpack" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Front Office Uniforms</h2>
+        </div>
+      </a>
+
+      <a href="../Contact/contact.html#quote" class="product-card">
+        <div class="card-media">
+          <span class="card-badge">HOTEL</span>
+          <img src="hl/hk.webp" alt="Khaki &amp; Black Utility School Bag" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Housekeeping Uniforms</h2>
+        </div>
+      </a>
+
+      <a href="../Contact/contact.html#quote" class="product-card">
+        <div class="card-media">
+          <span class="card-badge">HOTEL</span>
+          <img src="hl/rs.webp" alt="Grey &amp; Blue Insulated Lunch Bag" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Restaurant & Service Uniforms</h2>
+        </div>
+      </a>
+
+      <a href="../Contact/contact.html#quote" class="product-card">
+        <div class="card-media">
+          <span class="card-badge">HOTEL</span>
+          <img src="hl/hs.webp" alt="Red &amp; Black Heavy-Duty Student Backpack" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Hotel Staff Uniforms</h2>
+        </div>
+      </a>
+
+      <a href="../Contact/contact.html#quote" class="product-card">
+        <div class="card-media">
+          <span class="card-badge">HOTEL</span>
+          <img src="hl/wu.webp" alt="Black Formal Lace-Up School Shoes" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Waiter Uniforms</h2>
+        </div>
+      </a>
+
+      <a href="../Contact/contact.html#quote" class="product-card">
+        <div class="card-media">
+          <span class="card-badge">HOTEL</span>
+          <img src="hl/rs.webp" alt="White Canvas PT &amp; Drill Shoes" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Receptionist Uniforms</h2>
+        </div>
+      </a>
+
+     
+    </div>
+
+    <div class="hr-empty-state" id="emptyState" hidden>
+      No accessories matched your search. Try another keyword or click <strong>Clear</strong>.
+    </div>
+
+    <!-- Working 4-Page Pagination Pill -->
+    <nav class="pagination-bar" id="paginationBar" aria-label="Collection pagination">
+      
+    </nav>
+  </div>
+</section>
+  
+
+
+ <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <h2>D'BENZ GARB</h2>
+          <div class="footer-tagline">We Don't Just Make Uniforms. We Design Identities.</div>
+          <p>
+            Customised uniform manufacturing crafted for schools, corporates, healthcare, hospitality and industrial sectors combining tailored design, breathable fabrics and precision finishing.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7 .1 5.7.1 4.8.3 4 .6c-.8.3-1.5.7-2.2 1.4C1.1 2.7.7 3.4.4 4.2c-.3.8-.5 1.7-.5 3C0 8.3 0 8.7 0 12s0 3.7.1 5c.1 1.3.3 2.2.6 3 .3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.7.5 3 .6 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.3-.1 2.2-.3 3-.6.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.7.6-3 .1-1.3.1-1.7.1-5s0-3.7-.1-5c-.1-1.3-.3-2.2-.6-3-.3-.8-.7-1.5-1.4-2.2-.7-.7-1.4-1.1-2.2-1.4-.8-.3-1.7-.5-3-.6C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M22.7 0H1.3C.6 0 0 .6 0 1.3v21.3c0 .8.6 1.4 1.3 1.4h11.5v-9.3H9.7v-3.6h3.1V8.4c0-3.1 1.9-4.8 4.7-4.8 1.3 0 2.5.1 2.8.1v3.2h-1.9c-1.5 0-1.8.7-1.8 1.8v2.3h3.6l-.5 3.6h-3.1V24h6.1c.7 0 1.3-.6 1.3-1.3V1.3c0-.7-.6-1.3-1.3-1.3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.5c0 1 .8 1.8 1.8 1.8h20.4c1 0 1.8-.8 1.8-1.8V1.7c0-.9-.8-1.7-1.8-1.7z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#who-we-are">Who We Are</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#why-choose-us">Why Choose Us</a></li>
+            <li><a href="#testimonials">Client Reviews</a></li>
+          </ul>
+        </div>
+
+        <!-- Uniform Categories -->
+        <div class="footer-col">
+          <h3>Uniform Solutions</h3>
+          <ul class="footer-links">
+            <li><a href="#corporate">Corporate &amp; Office Wear</a></li>
+            <li><a href="#industrial">Industrial &amp; Workwear</a></li>
+            <li><a href="#healthcare">Healthcare &amp; Medical</a></li>
+            <li><a href="#hospitality">Hospitality &amp; Hotels</a></li>
+            <li><a href="#schools">School &amp; Institutional</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="footer-col">
+          <h3>Get In Touch</h3>
+          <ul class="contact-list">
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>Coimbatore, Tamil Nadu, India</span>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+              <a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <a href="mailto:info@dbenzgarb.com">info@dbenzgarb.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 D’ Benz Garb. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+        <script src="../js/access.js"></script>
+
+    
+</body>
+</html>
